@@ -1,0 +1,15 @@
+Caracteristicas Principais
+- linguagem oo
+- .Net framework
+- Ambiente Gerenciado
+- Poderoso como C++
+- Simples como VB
+- Padronizada pelo ECMA
+
+O que precisa
+- visual studio 
+- Um caderno/ bloco de anotações
+
+Pré-conhecimento 
+- conhecimento de algortmos 
+- recomendado: C/C++
